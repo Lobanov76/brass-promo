@@ -1,0 +1,7 @@
+node_modules/
+out/
+blender/frames/
+blender/*.blend1
+blender/*.log
+blender/still_v[1-5]*.png
+public/music.mp3

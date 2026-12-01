@@ -1,0 +1,21 @@
+{
+  "compositionId": "BrassPromo",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 1290,
+  "status": "storyboard-pending-approval",
+  "palette": {"black":"#0D1915","forest":"#355447","brass":"#C2A878","ivory":"#E8DCC0","muted":"#9DA99E"},
+  "audio": {"voice":false,"bpm":100,"style":"original liquid instrumental, muted low pulse, evolving warm pad, metallic glass plucks, soft UI foley"},
+  "shots": [
+    {"from":0,"to":150,"name":"hook","transition":"messages compress into a glowing pill"},
+    {"from":150,"to":300,"name":"book","transition":"pill widens into the booking interface"},
+    {"from":300,"to":480,"name":"service-master","transition":"choice card swings and resolves into a calendar"},
+    {"from":480,"to":630,"name":"time","transition":"16:30 pill moves toward center; curvature becomes confirmation ring"},
+    {"from":630,"to":750,"name":"confirmed","transition":"check ring sweeps the frame, returning as an AI message bubble"},
+    {"from":750,"to":930,"name":"ai","transition":"answer bubble folds into notification card"},
+    {"from":930,"to":1110,"name":"reminders-my-bookings","transition":"notifications slide together, becoming brass light stroke"},
+    {"from":1110,"to":1290,"name":"final","transition":"stroke resolves into BRASS; CTA stays long enough to read"}
+  ],
+  "bookingDemo": {"service":"Стрижка + борода","price":"220 000 сум","duration":"90 мин","master":"Азиз","date":"4 декабря","time":"16:30","question":"Есть парковка?","answer":"Да, бесплатная парковка у входа.","reminderButtons":["Приду","Отменить"],"bot":"@brass_barber_demo_bot"}
+}

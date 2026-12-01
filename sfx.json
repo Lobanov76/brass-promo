@@ -1,0 +1,12 @@
+{
+  "sounds": [
+    {"name": "snip", "want": "a cut of scissors, crisp metal"},
+    {"name": "whoosh", "want": "a soft airy swoosh, smooth and liquid, not harsh"},
+    {"name": "whoosh_big", "want": "a deep smooth whoosh transition, bigger, darker"},
+    {"name": "tap", "want": "a soft tap on glass, gentle"},
+    {"name": "success", "want": "a soft success sound, warm"},
+    {"name": "notify", "want": "a gentle notification, two light knocks"},
+    {"name": "pop", "want": "a small soft pop when a card settles"},
+    {"name": "riser", "want": "a smooth airy riser before a drop, 1.5 seconds"}
+  ]
+}

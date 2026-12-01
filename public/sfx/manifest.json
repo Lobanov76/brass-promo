@@ -1,0 +1,21 @@
+{
+ "theme": null,
+ "format": "wav",
+ "formats": [
+  "wav"
+ ],
+ "sounds": [
+  {
+   "name": "tap",
+   "file": "tap.wav",
+   "files": [
+    "tap.wav"
+   ],
+   "sound": "tap/soft",
+   "dur_s": 0.13,
+   "lufs_max": -19.1,
+   "loop": false,
+   "ok": true
+  }
+ ]
+}
